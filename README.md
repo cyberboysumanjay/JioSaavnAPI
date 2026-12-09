@@ -1,6 +1,6 @@
-## JioSaavn API [Unofficial]
+## JioSaavn API [official]
 
-### Show some :heart: and :star: the repo to support the project
+
 
 [![GitHub stars](https://img.shields.io/github/stars/cyberboysumanjay/jiosaavnapi.svg?style=social&label=Star)](https://github.com/cyberboysumanjay/JioSaavnAPI) ![GitHub followers](https://img.shields.io/github/followers/cyberboysumanjay.svg?style=social&label=Follow)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-Channel-orange)](https://t.me/sjprojects)
